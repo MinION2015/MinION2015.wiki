@@ -1,7 +1,5 @@
 The LengthDistribution package is there for getting lengths for the test sequences.
 It contains the LengthDistibution.class and the LengthRate.class.
-
-#LengthDistribution:
 LengthDistribution contains a LengthRate Object. There are two different constructors and a methode getting random lengths.
 
 ##LengthDistribution(String filename,int window)
