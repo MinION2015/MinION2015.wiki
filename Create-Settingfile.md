@@ -5,5 +5,5 @@ Before starting a run, you can use different length-distributions and base-calli
 3. Browse FastA-File for Length Distribution or Blast-File for Basecalling setting-file.
 4. Create.
 
-![](http://i.imgur.com/HSFbSoH.png?1)
+![](http://i.imgur.com/QahOPfX.png?1)
 
