@@ -1,5 +1,6 @@
 The BasecallingErrorRate Class contains the constructor:
 * public BasecallingErrorRate(String settingFilePath)
+
 and the following functions:
 * private static void generate(String settingFilePath)
 * public static void age(){
