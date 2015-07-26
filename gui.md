@@ -3,10 +3,3 @@ This class creates the main-frame to interact with the user. All other windows a
 ## Mainframe
 ![](http://i.imgur.com/ZpWsFIO.png?1)
 
-
-## Input-Options:
-
-![](http://i.imgur.com/QahOPfX.png?1)
-
-##Create-Setting-File:
-![](http://i.imgur.com/HSFbSoH.png?1)
