@@ -22,6 +22,21 @@ This function sets all parameters to paused/resumed/stop. The program should onl
 ###checkIfStoppedYet()#
 Checks if the stop button has been pressed yet. Then only the start is supposed to work. This is generally provided by the gui by greying buttons out, but just to be sure we also implemented this function.
 
+## Runner extends Thread#
+A new runner object gets the controller as input parameter and its main content is the overwritten run() function from Thread. 
+In order to do so it contains a few additional functions:
+
+###initialize()#
+It assigns the inputfile,flowcell, totalNumberOfTicks,outputFile and the statistics stored in the controller to a local class variable.
+
+###visualize(guiStatistics)#
+This function does nothing but displaying the calculated statistics to the user.
+
+###run()#
+Everytime the thread is started again, a new statistics object is created. Then a while loop is entered. It runs as long as the currentNumberOfTicks is smaller then the totalNumberOfTicks and the flowcell still has alive pores. Otherwise the run is endet. 
+In each iteration a random sequence from the inputFile is selected and the tick function applied to it. If the user selected real time out put, the flowcell output is continuously written to the file otherwise only when the whole run is executed. It then is waited a user chosen time until the next iteration is run. 
+Every tenth total number if ticks the statistics are displayed: for 1000 ticks: 0,100,200,...etc. Always the last statistics bevor the run() funtions ends (doens't work quite right yet), thus, either if time is up or when the flowcell doesn't contain anymore alive flowcell, is displayed. 
+
 
 
 
