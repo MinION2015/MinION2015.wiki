@@ -1,0 +1,1 @@
+Allowed input: Number greater zero.
