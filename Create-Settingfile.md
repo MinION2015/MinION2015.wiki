@@ -1,3 +1,4 @@
+Accesible via Mainframe>Tools>Create Settingfile.  
 Before starting a run, you can use different length-distributions and base-callings. You can create those setting files with the help of this page.  
 
 1. Set a directory where setting-files are saved  
