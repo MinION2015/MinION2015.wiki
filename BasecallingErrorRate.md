@@ -12,4 +12,17 @@ and the following functions:
 * double getDeletionExtProb()
 * int getRow(char a)
 
-Its duty is to read a ".setting" file wich contains the prob. of a base change, insertion and deletion.
+Its duty is to read a ".setting" file wich contains the prob. of a base change, insertion and deletion and store the data in some static variables.
+
+# public BasecallingErrorRate(String settingFilePath)
+
+The constructor calls the function generate(settingFilePath).
+
+# void generate(String settingFilePath)
+
+The function reads a ".setting" File and stores the gain information in the static variables:
+* double[4][4] transProbMatrix (from Base _ to Base _ %possibility)
+* double insertionProb
+* double insertionExtProb
+* double deletionProb
+* double deletionExtProb
