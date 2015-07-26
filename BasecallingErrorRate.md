@@ -30,3 +30,31 @@ Reads a ".setting" File and stores the gain information in the static variables:
 # void age()
 
 Worsens the values of the variables.
+
+# double getValue(int i, int j)
+
+Returns the value of transProbMatrix[i][j].
+
+# String getBase(int i)
+
+Returns what Base is in Line i.
+
+#double getInsertionProb()
+
+Returns the value of InsertionProb.
+
+#double getInsertionExtProb()
+
+Returns the value of InsertionExtProb.
+
+#double getDeletionProb()
+
+Returns the value of DeletionProb.
+
+#double getDeletionExtProb()
+
+Returns the value of DeletionExtProb.
+
+#int getRow(char a)
+
+Returns in which line of the matrix Base char a is represented.  
